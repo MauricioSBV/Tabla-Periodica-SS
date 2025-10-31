@@ -34,7 +34,7 @@ class HandDetector:
         if results.multi_hand_landmarks:
             for hand_landmarks in results.multi_hand_landmarks:
                 # Obtener coordenadas del dedo índice (landmark 8)
-                index_finger = hand_landmarks.landmark[8]
+                index_finger = hand_landmarks.landmark[self.mp_hands.HandLandmark.INDEX_FINGER_TIP]
                 
                 # Convertir coordenadas normalizadas a píxeles
                 h, w, _ = frame.shape
@@ -51,31 +51,13 @@ class HandDetector:
         
         return None
     
-    def is_finger_touching(self, frame, threshold: int = 50) -> bool:
-        """
-        Determina si el dedo está tocando la superficie basándose en la posición Z.
-        
-        Args:
-            frame: Frame de la cámara
-            threshold: Umbral de distancia para considerar que está tocando
-            
-        Returns:
-            True si el dedo está tocando, False en caso contrario
-        """
-        rgb_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-        results = self.hands.process(rgb_frame)
-        
-        if results.multi_hand_landmarks:
-            for hand_landmarks in results.multi_hand_landmarks:
-                # Obtener coordenadas del dedo índice y medio
-                index_finger = hand_landmarks.landmark[8]
-                middle_finger = hand_landmarks.landmark[12]
-                
-                # Si el dedo índice está más cerca que el medio, probablemente está tocando
-                if index_finger.z < middle_finger.z - 0.02:
-                    return True
-        
-        return False
+    # --- Función eliminada ---
+    # def is_finger_touching(self, frame, threshold: int = 50) -> bool:
+    #     """
+    #     Esta función fue eliminada. La lógica de "toque" ahora se maneja
+    #     con un temporizador de 2 segundos en main_braille.py.
+    #     """
+    #     pass
     
     def release(self):
         """Libera los recursos del detector."""

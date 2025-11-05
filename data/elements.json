@@ -1,0 +1,1066 @@
+{
+  "elements": [
+    {
+      "number": 1,
+      "symbol": "H",
+      "name": "Hidrógeno",
+      "atomic_mass": 1.008,
+      "description": "El hidrógeno es el elemento más ligero y abundante del universo. Es un gas incoloro, inodoro e insípido que forma parte del agua y de todos los compuestos orgánicos.",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "number": 2,
+      "symbol": "He",
+      "name": "Helio",
+      "atomic_mass": 4.003,
+      "description": "El helio es un gas noble incoloro, inodoro e insípido. Es el segundo elemento más ligero y se usa en globos y dirigibles por su baja densidad.",
+      "row": 1,
+      "column": 18
+    },
+    {
+      "number": 3,
+      "symbol": "Li",
+      "name": "Litio",
+      "atomic_mass": 6.941,
+      "description": "El litio es un metal alcalino blando, blanco plateado, que reacciona con el agua. Se utiliza en baterías recargables y en la industria cerámica.",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "number": 4,
+      "symbol": "Be",
+      "name": "Berilio",
+      "atomic_mass": 9.012,
+      "description": "El berilio es un metal alcalinotérreo, ligero y fuerte, usado en aleaciones con cobre para fabricar herramientas y componentes electrónicos.",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "number": 5,
+      "symbol": "B",
+      "name": "Boro",
+      "atomic_mass": 10.811,
+      "description": "El boro es un metaloide que se usa en la fabricación de vidrio de borosilicato, agentes de limpieza y fertilizantes.",
+      "row": 2,
+      "column": 13
+    },
+    {
+      "number": 6,
+      "symbol": "C",
+      "name": "Carbono",
+      "atomic_mass": 12.011,
+      "description": "El carbono es un no metal fundamental para la vida. Se presenta en varias formas alotrópicas, como el diamante y el grafito, y forma la base de la química orgánica.",
+      "row": 2,
+      "column": 14
+    },
+    {
+      "number": 7,
+      "symbol": "N",
+      "name": "Nitrógeno",
+      "atomic_mass": 14.007,
+      "description": "El nitrógeno es un gas diatómico, inerte, que constituye aproximadamente el 78% de la atmósfera terrestre. Es esencial para los aminoácidos y el ADN.",
+      "row": 2,
+      "column": 15
+    },
+    {
+      "number": 8,
+      "symbol": "O",
+      "name": "Oxígeno",
+      "atomic_mass": 15.999,
+      "description": "El oxígeno es un gas no metálico, vital para la respiración de la mayoría de los seres vivos y fundamental para la combustión.",
+      "row": 2,
+      "column": 16
+    },
+    {
+      "number": 9,
+      "symbol": "F",
+      "name": "Flúor",
+      "atomic_mass": 18.998,
+      "description": "El flúor es el halógeno más reactivo y electronegativo. Es un gas de color amarillo pálido y tóxico que se usa en la producción de pasta de dientes y fluorocarbonos.",
+      "row": 2,
+      "column": 17
+    },
+    {
+      "number": 10,
+      "symbol": "Ne",
+      "name": "Neón",
+      "atomic_mass": 20.18,
+      "description": "El neón es un gas noble incoloro y inodoro. Emite un característico resplandor rojo-anaranjado cuando se usa en tubos de vacío, de ahí su uso en letreros luminosos.",
+      "row": 2,
+      "column": 18
+    },
+    {
+      "number": 11,
+      "symbol": "Na",
+      "name": "Sodio",
+      "atomic_mass": 22.99,
+      "description": "El sodio es un metal alcalino blando y reactivo, que reacciona violentamente con el agua. Es un componente esencial de la sal de mesa y de los electrolitos corporales.",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "number": 12,
+      "symbol": "Mg",
+      "name": "Magnesio",
+      "atomic_mass": 24.305,
+      "description": "El magnesio es un metal alcalinotérreo ligero, resistente y plateado. Es un componente clave de la clorofila y se usa en aleaciones ligeras y en fuegos artificiales.",
+      "row": 3,
+      "column": 2
+    },
+    {
+      "number": 13,
+      "symbol": "Al",
+      "name": "Aluminio",
+      "atomic_mass": 26.982,
+      "description": "El aluminio es un metal del grupo del boro, ligero, maleable y resistente a la corrosión. Es el metal más abundante en la corteza terrestre y se usa en envases y aviones.",
+      "row": 3,
+      "column": 13
+    },
+    {
+      "number": 14,
+      "symbol": "Si",
+      "name": "Silicio",
+      "atomic_mass": 28.085,
+      "description": "El silicio es un metaloide y el segundo elemento más abundante en la corteza terrestre. Es un semiconductor fundamental en la industria de la electrónica y la informática.",
+      "row": 3,
+      "column": 14
+    },
+    {
+      "number": 15,
+      "symbol": "P",
+      "name": "Fósforo",
+      "atomic_mass": 30.974,
+      "description": "El fósforo es un no metal reactivo, esencial para la vida. Se presenta en diversas formas, como el fósforo blanco (tóxico) y el rojo (más estable).",
+      "row": 3,
+      "column": 15
+    },
+    {
+      "number": 16,
+      "symbol": "S",
+      "name": "Azufre",
+      "atomic_mass": 32.065,
+      "description": "El azufre es un no metal de color amarillo brillante. Se encuentra en la naturaleza en forma de cristales y se usa para fabricar ácido sulfúrico y en la vulcanización del caucho.",
+      "row": 3,
+      "column": 16
+    },
+    {
+      "number": 17,
+      "symbol": "Cl",
+      "name": "Cloro",
+      "atomic_mass": 35.453,
+      "description": "El cloro es un halógeno, un gas amarillo verdoso y tóxico. Se utiliza como desinfectante en el tratamiento del agua y en la fabricación de plásticos como el PVC.",
+      "row": 3,
+      "column": 17
+    },
+    {
+      "number": 18,
+      "symbol": "Ar",
+      "name": "Argón",
+      "atomic_mass": 39.948,
+      "description": "El argón es un gas noble incoloro e inodoro. Se utiliza en soldadura para proteger los metales de la oxidación y en bombillas incandescentes para prolongar su vida útil.",
+      "row": 3,
+      "column": 18
+    },
+    {
+      "number": 19,
+      "symbol": "K",
+      "name": "Potasio",
+      "atomic_mass": 39.098,
+      "description": "El potasio es un metal alcalino blando y muy reactivo. Es un electrolito esencial para el funcionamiento de las células, músculos y nervios.",
+      "row": 4,
+      "column": 1
+    },
+    {
+      "number": 20,
+      "symbol": "Ca",
+      "name": "Calcio",
+      "atomic_mass": 40.078,
+      "description": "El calcio es un metal alcalinotérreo, blanco plateado. Es un componente fundamental de huesos y dientes y se usa en la industria cementera y calera.",
+      "row": 4,
+      "column": 2
+    },
+    {
+      "number": 21,
+      "symbol": "Sc",
+      "name": "Escandio",
+      "atomic_mass": 44.956,
+      "description": "El escandio es un metal de transición blanco plateado. Se usa en aleaciones ligeras para la industria aeroespacial y en la fabricación de luces de alta intensidad.",
+      "row": 4,
+      "column": 3
+    },
+    {
+      "number": 22,
+      "symbol": "Ti",
+      "name": "Titanio",
+      "atomic_mass": 47.867,
+      "description": "El titanio es un metal de transición conocido por su alta resistencia a la corrosión y su bajo peso. Se utiliza en la industria aeroespacial, prótesis médicas y equipamiento deportivo.",
+      "row": 4,
+      "column": 4
+    },
+    {
+      "number": 23,
+      "symbol": "V",
+      "name": "Vanadio",
+      "atomic_mass": 50.942,
+      "description": "El vanadio es un metal de transición que se usa principalmente para fortalecer el acero, creando aleaciones muy resistentes.",
+      "row": 4,
+      "column": 5
+    },
+    {
+      "number": 24,
+      "symbol": "Cr",
+      "name": "Cromo",
+      "atomic_mass": 51.996,
+      "description": "El cromo es un metal de transición duro, brillante y resistente a la corrosión. Se usa en el cromado de metales para dar un acabado decorativo y protector.",
+      "row": 4,
+      "column": 6
+    },
+    {
+      "number": 25,
+      "symbol": "Mn",
+      "name": "Manganeso",
+      "atomic_mass": 54.938,
+      "description": "El manganeso es un metal de transición que se utiliza principalmente en la producción de acero inoxidable y para baterías.",
+      "row": 4,
+      "column": 7
+    },
+    {
+      "number": 26,
+      "symbol": "Fe",
+      "name": "Hierro",
+      "atomic_mass": 55.845,
+      "description": "El hierro es un metal de transición y el cuarto elemento más abundante en la corteza terrestre. Es el principal componente del acero y fundamental en la producción de estructuras y maquinaria.",
+      "row": 4,
+      "column": 8
+    },
+    {
+      "number": 27,
+      "symbol": "Co",
+      "name": "Cobalto",
+      "atomic_mass": 58.933,
+      "description": "El cobalto es un metal de transición ferromagnético. Se utiliza en aleaciones para imanes, herramientas de corte de alta velocidad y baterías recargables.",
+      "row": 4,
+      "column": 9
+    },
+    {
+      "number": 28,
+      "symbol": "Ni",
+      "name": "Níquel",
+      "atomic_mass": 58.693,
+      "description": "El níquel es un metal de transición plateado, resistente a la corrosión y a la oxidación. Se usa para fabricar acero inoxidable, baterías y monedas.",
+      "row": 4,
+      "column": 10
+    },
+    {
+      "number": 29,
+      "symbol": "Cu",
+      "name": "Cobre",
+      "atomic_mass": 63.546,
+      "description": "El cobre es un metal de transición con alta conductividad térmica y eléctrica. Se utiliza extensamente en cables, tuberías y componentes electrónicos.",
+      "row": 4,
+      "column": 11
+    },
+    {
+      "number": 30,
+      "symbol": "Zn",
+      "name": "Zinc",
+      "atomic_mass": 65.38,
+      "description": "El zinc es un metal de transición usado principalmente como revestimiento protector (galvanizado) para prevenir la corrosión del hierro y el acero.",
+      "row": 4,
+      "column": 12
+    },
+    {
+      "number": 31,
+      "symbol": "Ga",
+      "name": "Galio",
+      "atomic_mass": 69.723,
+      "description": "El galio es un metal blando y plateado que se funde a una temperatura cercana a la del cuerpo humano. Se utiliza en la electrónica y en termómetros.",
+      "row": 4,
+      "column": 13
+    },
+    {
+      "number": 32,
+      "symbol": "Ge",
+      "name": "Germanio",
+      "atomic_mass": 72.64,
+      "description": "El germanio es un metaloide brillante, duro y frágil. Es un semiconductor importante, usado en transistores y detectores infrarrojos.",
+      "row": 4,
+      "column": 14
+    },
+    {
+      "number": 33,
+      "symbol": "As",
+      "name": "Arsénico",
+      "atomic_mass": 74.922,
+      "description": "El arsénico es un metaloide tóxico. Se usa en algunas aleaciones y en la industria de los semiconductores, pero su uso ha disminuido por su toxicidad.",
+      "row": 4,
+      "column": 15
+    },
+    {
+      "number": 34,
+      "symbol": "Se",
+      "name": "Selenio",
+      "atomic_mass": 78.971,
+      "description": "El selenio es un no metal que tiene propiedades fotoconductoras. Se utiliza en fotocopiadoras, células solares y pigmentos.",
+      "row": 4,
+      "column": 16
+    },
+    {
+      "number": 35,
+      "symbol": "Br",
+      "name": "Bromo",
+      "atomic_mass": 79.904,
+      "description": "El bromo es un halógeno, el único no metal que es líquido a temperatura ambiente. Es un líquido volátil de color rojo-marrón, usado como retardante de llama y en la industria farmacéutica.",
+      "row": 4,
+      "column": 17
+    },
+    {
+      "number": 36,
+      "symbol": "Kr",
+      "name": "Kriptón",
+      "atomic_mass": 83.798,
+      "description": "El kriptón es un gas noble incoloro e inodoro. Se usa en algunas bombillas de luz y en luces de flash fotográfico de alta velocidad.",
+      "row": 4,
+      "column": 18
+    },
+    {
+      "number": 37,
+      "symbol": "Rb",
+      "name": "Rubidio",
+      "atomic_mass": 85.468,
+      "description": "El rubidio es un metal alcalino muy reactivo y blando. Se utiliza en relojes atómicos y en células fotoeléctricas.",
+      "row": 5,
+      "column": 1
+    },
+    {
+      "number": 38,
+      "symbol": "Sr",
+      "name": "Estroncio",
+      "atomic_mass": 87.62,
+      "description": "El estroncio es un metal alcalinotérreo que reacciona con el agua. Sus sales se utilizan para producir el color rojo intenso en los fuegos artificiales.",
+      "row": 5,
+      "column": 2
+    },
+    {
+      "number": 39,
+      "symbol": "Y",
+      "name": "Itrio",
+      "atomic_mass": 88.906,
+      "description": "El itrio es un metal de transición plateado. Se usa en la fabricación de fósforos rojos para televisores a color y en superconductores.",
+      "row": 5,
+      "column": 3
+    },
+    {
+      "number": 40,
+      "symbol": "Zr",
+      "name": "Zirconio",
+      "atomic_mass": 91.224,
+      "description": "El zirconio es un metal de transición muy resistente a la corrosión. Se utiliza en reactores nucleares y para fabricar joyas de imitación de diamante (zirconia cúbica).",
+      "row": 5,
+      "column": 4
+    },
+    {
+      "number": 41,
+      "symbol": "Nb",
+      "name": "Niobio",
+      "atomic_mass": 92.906,
+      "description": "El niobio es un metal de transición gris, blando y dúctil. Se usa en aleaciones de acero de alta resistencia y en imanes superconductores.",
+      "row": 5,
+      "column": 5
+    },
+    {
+      "number": 42,
+      "symbol": "Mo",
+      "name": "Molibdeno",
+      "atomic_mass": 95.95,
+      "description": "El molibdeno es un metal de transición refractario. Se usa en aleaciones de acero para aumentar la dureza y la resistencia a altas temperaturas.",
+      "row": 5,
+      "column": 6
+    },
+    {
+      "number": 43,
+      "symbol": "Tc",
+      "name": "Tecnecio",
+      "atomic_mass": 98,
+      "description": "El tecnecio es el primer elemento radiactivo sintético. Se utiliza en medicina nuclear para procedimientos de diagnóstico.",
+      "row": 5,
+      "column": 7
+    },
+    {
+      "number": 44,
+      "symbol": "Ru",
+      "name": "Rutenio",
+      "atomic_mass": 101.07,
+      "description": "El rutenio es un metal de transición del grupo del platino. Se usa para endurecer aleaciones de platino y paladio y en contactos eléctricos.",
+      "row": 5,
+      "column": 8
+    },
+    {
+      "number": 45,
+      "symbol": "Rh",
+      "name": "Rodio",
+      "atomic_mass": 102.906,
+      "description": "El rodio es un metal de transición precioso y brillante. Se usa en la industria automotriz como catalizador en los convertidores catalíticos.",
+      "row": 5,
+      "column": 9
+    },
+    {
+      "number": 46,
+      "symbol": "Pd",
+      "name": "Paladio",
+      "atomic_mass": 106.42,
+      "description": "El paladio es un metal de transición del grupo del platino. Es un metal precioso usado en convertidores catalíticos, joyería y electrónica.",
+      "row": 5,
+      "column": 10
+    },
+    {
+      "number": 47,
+      "symbol": "Ag",
+      "name": "Plata",
+      "atomic_mass": 107.868,
+      "description": "La plata es un metal de transición precioso, conocido por ser el mejor conductor de electricidad y calor. Se utiliza en joyería, monedas y fotografía.",
+      "row": 5,
+      "column": 11
+    },
+    {
+      "number": 48,
+      "symbol": "Cd",
+      "name": "Cadmio",
+      "atomic_mass": 112.414,
+      "description": "El cadmio es un metal de transición blando y tóxico. Se usa en baterías recargables de níquel-cadmio, aunque su uso está disminuyendo.",
+      "row": 5,
+      "column": 12
+    },
+    {
+      "number": 49,
+      "symbol": "In",
+      "name": "Indio",
+      "atomic_mass": 114.818,
+      "description": "El indio es un metal del grupo del boro, muy blando y maleable. Se utiliza para fabricar electrodos transparentes en pantallas táctiles y LCD.",
+      "row": 5,
+      "column": 13
+    },
+    {
+      "number": 50,
+      "symbol": "Sn",
+      "name": "Estaño",
+      "atomic_mass": 118.71,
+      "description": "El estaño es un metal del grupo del carbono, conocido por su bajo punto de fusión. Se usa en soldadura y para recubrir latas de acero.",
+      "row": 5,
+      "column": 14
+    },
+    {
+      "number": 51,
+      "symbol": "Sb",
+      "name": "Antimonio",
+      "atomic_mass": 121.76,
+      "description": "El antimonio es un metaloide quebradizo, blanco plateado. Se usa en aleaciones para endurecer el plomo y en la industria de los semiconductores.",
+      "row": 5,
+      "column": 15
+    },
+    {
+      "number": 52,
+      "symbol": "Te",
+      "name": "Telurio",
+      "atomic_mass": 127.6,
+      "description": "El telurio es un metaloide que se usa en semiconductores, aleaciones y en células solares.",
+      "row": 5,
+      "column": 16
+    },
+    {
+      "number": 53,
+      "symbol": "I",
+      "name": "Yodo",
+      "atomic_mass": 126.904,
+      "description": "El yodo es un halógeno que se presenta como un sólido cristalino violeta. Se usa como desinfectante y es esencial para el funcionamiento de la glándula tiroides.",
+      "row": 5,
+      "column": 17
+    },
+    {
+      "number": 54,
+      "symbol": "Xe",
+      "name": "Xenón",
+      "atomic_mass": 131.293,
+      "description": "El xenón es un gas noble inodoro e incoloro. Se utiliza en lámparas de xenón, flashes fotográficos y proyectores de cine.",
+      "row": 5,
+      "column": 18
+    },
+    {
+      "number": 55,
+      "symbol": "Cs",
+      "name": "Cesio",
+      "atomic_mass": 132.905,
+      "description": "El cesio es un metal alcalino blando y el más reactivo de los metales. Se usa en relojes atómicos y en células fotoeléctricas.",
+      "row": 6,
+      "column": 1
+    },
+    {
+      "number": 56,
+      "symbol": "Ba",
+      "name": "Bario",
+      "atomic_mass": 137.327,
+      "description": "El bario es un metal alcalinotérreo. Sus sales se usan para dar el color verde en los fuegos artificiales y en la industria del petróleo.",
+      "row": 6,
+      "column": 2
+    },
+    {
+      "number": 57,
+      "symbol": "La",
+      "name": "Lantano",
+      "atomic_mass": 138.905,
+      "description": "El lantano es el primer elemento de las tierras raras. Se usa en la producción de vidrios ópticos y en la iluminación.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 58,
+      "symbol": "Ce",
+      "name": "Cerio",
+      "atomic_mass": 140.116,
+      "description": "El cerio es un lantánido, el más abundante de las tierras raras. Se usa en catalizadores de automóviles, en la industria del vidrio y en la metalurgia.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 59,
+      "symbol": "Pr",
+      "name": "Praseodimio",
+      "atomic_mass": 140.908,
+      "description": "El praseodimio es un lantánido que se usa para producir los colores amarillo y verde en el vidrio y la cerámica, así como en imanes.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 60,
+      "symbol": "Nd",
+      "name": "Neodimio",
+      "atomic_mass": 144.242,
+      "description": "El neodimio es un lantánido que se utiliza para fabricar los imanes permanentes más potentes del mundo.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 61,
+      "symbol": "Pm",
+      "name": "Prometio",
+      "atomic_mass": 145,
+      "description": "El prometio es un lantánido radiactivo. Se usa en aplicaciones de investigación, en baterías nucleares y como fuente de rayos X portátil.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 62,
+      "symbol": "Sm",
+      "name": "Samario",
+      "atomic_mass": 150.36,
+      "description": "El samario es un lantánido que se usa en imanes permanentes y en la industria nuclear como absorbente de neutrones.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 63,
+      "symbol": "Eu",
+      "name": "Europio",
+      "atomic_mass": 151.964,
+      "description": "El europio es un lantánido que se utiliza para fabricar fósforos rojos y azules en televisores y pantallas de computadoras.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 64,
+      "symbol": "Gd",
+      "name": "Gadolinio",
+      "atomic_mass": 157.25,
+      "description": "El gadolinio es un lantánido que se usa como agente de contraste en resonancias magnéticas y en la industria nuclear.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 65,
+      "symbol": "Tb",
+      "name": "Terbio",
+      "atomic_mass": 158.925,
+      "description": "El terbio es un lantánido que se usa en aleaciones, en dispositivos de estado sólido y como activador en fósforos verdes.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 66,
+      "symbol": "Dy",
+      "name": "Disprosio",
+      "atomic_mass": 162.5,
+      "description": "El disprosio es un lantánido que se usa en la industria de los imanes, láseres y en la industria de los reactores nucleares.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 67,
+      "symbol": "Ho",
+      "name": "Holmio",
+      "atomic_mass": 164.93,
+      "description": "El holmio es un lantánido que se usa en la fabricación de láseres y en la industria nuclear.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 68,
+      "symbol": "Er",
+      "name": "Erbio",
+      "atomic_mass": 167.259,
+      "description": "El erbio es un lantánido que se utiliza en amplificadores de fibra óptica para aumentar la señal en las redes de telecomunicaciones.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 69,
+      "symbol": "Tm",
+      "name": "Tulio",
+      "atomic_mass": 168.934,
+      "description": "El tulio es un lantánido que se usa en láseres portátiles y en la medicina nuclear.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 70,
+      "symbol": "Yb",
+      "name": "Iterbio",
+      "atomic_mass": 173.045,
+      "description": "El iterbio es un lantánido que se usa en la fabricación de aceros inoxidables y en la investigación de materiales.",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 71,
+      "symbol": "Lu",
+      "name": "Lutecio",
+      "atomic_mass": 174.967,
+      "description": "El lutecio es el último elemento de los lantánidos. Se usa en la tomografía por emisión de positrones (PET).",
+      "row": 6,
+      "column": 3
+    },
+    {
+      "number": 72,
+      "symbol": "Hf",
+      "name": "Hafnio",
+      "atomic_mass": 178.49,
+      "description": "El hafnio es un metal de transición resistente a la corrosión. Se utiliza en barras de control en reactores nucleares y en superaleaciones.",
+      "row": 6,
+      "column": 4
+    },
+    {
+      "number": 73,
+      "symbol": "Ta",
+      "name": "Tántalo",
+      "atomic_mass": 180.948,
+      "description": "El tántalo es un metal de transición muy resistente a la corrosión. Se usa en condensadores para electrónica y en equipos quirúrgicos.",
+      "row": 6,
+      "column": 5
+    },
+    {
+      "number": 74,
+      "symbol": "W",
+      "name": "Wolframio (Tungsteno)",
+      "atomic_mass": 183.84,
+      "description": "El wolframio es un metal de transición con el punto de fusión más alto de todos los elementos. Se usa en filamentos de bombillas y en herramientas de corte de alta velocidad.",
+      "row": 6,
+      "column": 6
+    },
+    {
+      "number": 75,
+      "symbol": "Re",
+      "name": "Renio",
+      "atomic_mass": 186.207,
+      "description": "El renio es un metal de transición raro. Se usa en aleaciones de alta temperatura para turbinas de aviones a reacción y en la industria del petróleo.",
+      "row": 6,
+      "column": 7
+    },
+    {
+      "number": 76,
+      "symbol": "Os",
+      "name": "Osmio",
+      "atomic_mass": 190.23,
+      "description": "El osmio es un metal de transición, el elemento más denso conocido. Se usa en aleaciones para puntas de bolígrafos y contactos eléctricos.",
+      "row": 6,
+      "column": 8
+    },
+    {
+      "number": 77,
+      "symbol": "Ir",
+      "name": "Iridio",
+      "atomic_mass": 192.217,
+      "description": "El iridio es un metal de transición muy duro y resistente a la corrosión. Se usa en aleaciones para crisoles y en la punta de los bolígrafos.",
+      "row": 6,
+      "column": 9
+    },
+    {
+      "number": 78,
+      "symbol": "Pt",
+      "name": "Platino",
+      "atomic_mass": 195.084,
+      "description": "El platino es un metal de transición precioso, denso y maleable. Se utiliza en joyería, catalizadores y equipos de laboratorio.",
+      "row": 6,
+      "column": 10
+    },
+    {
+      "number": 79,
+      "symbol": "Au",
+      "name": "Oro",
+      "atomic_mass": 196.967,
+      "description": "El oro es un metal de transición precioso, inalterable y muy maleable. Se usa en joyería, electrónica y como reserva monetaria.",
+      "row": 6,
+      "column": 11
+    },
+    {
+      "number": 80,
+      "symbol": "Hg",
+      "name": "Mercurio",
+      "atomic_mass": 200.592,
+      "description": "El mercurio es un metal de transición, el único que es líquido a temperatura ambiente. Es tóxico y se usa en termómetros, barómetros e interruptores.",
+      "row": 6,
+      "column": 12
+    },
+    {
+      "number": 81,
+      "symbol": "Tl",
+      "name": "Talio",
+      "atomic_mass": 204.38,
+      "description": "El talio es un metal pesado, blando y tóxico. Se usa en electrónica, detectores infrarrojos y aleaciones de bajo punto de fusión.",
+      "row": 6,
+      "column": 13
+    },
+    {
+      "number": 82,
+      "symbol": "Pb",
+      "name": "Plomo",
+      "atomic_mass": 207.2,
+      "description": "El plomo es un metal pesado, denso y maleable. Se utiliza en baterías de automóviles, en la protección contra la radiación y en soldadura.",
+      "row": 6,
+      "column": 14
+    },
+    {
+      "number": 83,
+      "symbol": "Bi",
+      "name": "Bismuto",
+      "atomic_mass": 208.98,
+      "description": "El bismuto es un metal del grupo del nitrógeno, blanco rosado y frágil. Es el elemento pesado estable más grande y se usa en aleaciones de bajo punto de fusión.",
+      "row": 6,
+      "column": 15
+    },
+    {
+      "number": 84,
+      "symbol": "Po",
+      "name": "Polonio",
+      "atomic_mass": 209,
+      "description": "El polonio es un metaloide radiactivo, muy raro. Se usa en fuentes de partículas alfa y como fuente de calor en sondas espaciales.",
+      "row": 6,
+      "column": 16
+    },
+    {
+      "number": 85,
+      "symbol": "At",
+      "name": "Astato",
+      "atomic_mass": 210,
+      "description": "El astato es un halógeno radiactivo extremadamente raro. No existen isótopos estables y se usa en aplicaciones de investigación.",
+      "row": 6,
+      "column": 17
+    },
+    {
+      "number": 86,
+      "symbol": "Rn",
+      "name": "Radón",
+      "atomic_mass": 222,
+      "description": "El radón es un gas noble radiactivo, inodoro e incoloro. Se forma por la desintegración del uranio y el torio en el suelo y es un riesgo para la salud.",
+      "row": 6,
+      "column": 18
+    },
+    {
+      "number": 87,
+      "symbol": "Fr",
+      "name": "Francio",
+      "atomic_mass": 223,
+      "description": "El francio es un metal alcalino altamente radiactivo y el segundo elemento más raro. Se desintegra rápidamente y no tiene usos comerciales.",
+      "row": 7,
+      "column": 1
+    },
+    {
+      "number": 88,
+      "symbol": "Ra",
+      "name": "Radio",
+      "atomic_mass": 226,
+      "description": "El radio es un metal alcalinotérreo radiactivo. Fue usado en pinturas luminiscentes, pero su uso ha sido prohibido por sus efectos sobre la salud.",
+      "row": 7,
+      "column": 2
+    },
+    {
+      "number": 89,
+      "symbol": "Ac",
+      "name": "Actinio",
+      "atomic_mass": 227,
+      "description": "El actinio es un metal de transición radiactivo. Es el primer elemento de la serie de los actínidos y se usa en aplicaciones de radioterapia.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 90,
+      "symbol": "Th",
+      "name": "Torio",
+      "atomic_mass": 232.038,
+      "description": "El torio es un actínido radiactivo y un posible combustible nuclear alternativo. Se usa en la fabricación de lentes de alta calidad y filamentos.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 91,
+      "symbol": "Pa",
+      "name": "Protactinio",
+      "atomic_mass": 231.036,
+      "description": "El protactinio es un actínido radiactivo, raro y altamente tóxico. No tiene aplicaciones comerciales.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 92,
+      "symbol": "U",
+      "name": "Uranio",
+      "atomic_mass": 238.029,
+      "description": "El uranio es un actínido radiactivo, el elemento natural más pesado. Es el principal combustible en los reactores nucleares.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 93,
+      "symbol": "Np",
+      "name": "Neptunio",
+      "atomic_mass": 237,
+      "description": "El neptunio es el primer elemento transuránico. Es un actínido sintético y radiactivo.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 94,
+      "symbol": "Pu",
+      "name": "Plutonio",
+      "atomic_mass": 244,
+      "description": "El plutonio es un actínido sintético, altamente radiactivo y tóxico. Se utiliza como combustible en reactores nucleares y en armas atómicas.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 95,
+      "symbol": "Am",
+      "name": "Americio",
+      "atomic_mass": 243,
+      "description": "El americio es un actínido sintético y radiactivo. Se utiliza en la mayoría de los detectores de humo.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 96,
+      "symbol": "Cm",
+      "name": "Curio",
+      "atomic_mass": 247,
+      "description": "El curio es un actínido sintético y radiactivo. Se usa en fuentes de energía para sondas espaciales y en la investigación de materiales.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 97,
+      "symbol": "Bk",
+      "name": "Berkelio",
+      "atomic_mass": 247,
+      "description": "El berkelio es un actínido sintético, radiactivo. Se ha utilizado en la síntesis de otros elementos más pesados.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 98,
+      "symbol": "Cf",
+      "name": "Californio",
+      "atomic_mass": 251,
+      "description": "El californio es un actínido sintético y radiactivo. Es una fuente de neutrones muy potente, utilizada en el tratamiento de tumores cerebrales.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 99,
+      "symbol": "Es",
+      "name": "Einstenio",
+      "atomic_mass": 252,
+      "description": "El einstainio es un actínido sintético y radiactivo, producido en cantidades muy pequeñas. No tiene aplicaciones conocidas fuera de la investigación.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 100,
+      "symbol": "Fm",
+      "name": "Fermio",
+      "atomic_mass": 257,
+      "description": "El fermio es un actínido sintético y radiactivo, nombrado en honor a Enrico Fermi. No tiene usos conocidos fuera de la investigación.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 101,
+      "symbol": "Md",
+      "name": "Mendelevio",
+      "atomic_mass": 258,
+      "description": "El mendelevio es un actínido sintético y radiactivo, nombrado en honor a Dmitri Mendeléyev. No tiene usos conocidos fuera de la investigación.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 102,
+      "symbol": "No",
+      "name": "Nobelio",
+      "atomic_mass": 259,
+      "description": "El nobelio es un actínido sintético y radiactivo, nombrado en honor a Alfred Nobel. No tiene usos conocidos fuera de la investigación.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 103,
+      "symbol": "Lr",
+      "name": "Lawrencio",
+      "atomic_mass": 266,
+      "description": "El lawrencio es un actínido sintético y radiactivo, nombrado en honor a Ernest O. Lawrence. Es el último elemento de la serie de los actínidos.",
+      "row": 7,
+      "column": 3
+    },
+    {
+      "number": 104,
+      "symbol": "Rf",
+      "name": "Rutherfordio",
+      "atomic_mass": 267,
+      "description": "El rutherfordio es un metal de transición sintético y radiactivo. Fue nombrado en honor a Ernest Rutherford.",
+      "row": 7,
+      "column": 4
+    },
+    {
+      "number": 105,
+      "symbol": "Db",
+      "name": "Dubnio",
+      "atomic_mass": 268,
+      "description": "El dubnio es un metal de transición sintético y radiactivo. No tiene usos fuera de la investigación.",
+      "row": 7,
+      "column": 5
+    },
+    {
+      "number": 106,
+      "symbol": "Sg",
+      "name": "Seaborgio",
+      "atomic_mass": 269,
+      "description": "El seaborgio es un metal de transición sintético y radiactivo. Fue nombrado en honor al químico Glenn T. Seaborg.",
+      "row": 7,
+      "column": 6
+    },
+    {
+      "number": 107,
+      "symbol": "Bh",
+      "name": "Bohrio",
+      "atomic_mass": 270,
+      "description": "El bohrio es un metal de transición sintético y radiactivo. Fue nombrado en honor al físico Niels Bohr.",
+      "row": 7,
+      "column": 7
+    },
+    {
+      "number": 108,
+      "symbol": "Hs",
+      "name": "Hassio",
+      "atomic_mass": 277,
+      "description": "El hassio es un metal de transición sintético y radiactivo. Fue nombrado en honor al estado alemán de Hesse.",
+      "row": 7,
+      "column": 8
+    },
+    {
+      "number": 109,
+      "symbol": "Mt",
+      "name": "Meitnerio",
+      "atomic_mass": 278,
+      "description": "El meitnerio es un metal de transición sintético y radiactivo. Fue nombrado en honor a la física Lise Meitner.",
+      "row": 7,
+      "column": 9
+    },
+    {
+      "number": 110,
+      "symbol": "Ds",
+      "name": "Darmstadtio",
+      "atomic_mass": 281,
+      "description": "El darmstadtio es un metal de transición sintético y radiactivo. Fue nombrado en honor a la ciudad de Darmstadt, Alemania.",
+      "row": 7,
+      "column": 10
+    },
+    {
+      "number": 111,
+      "symbol": "Rg",
+      "name": "Roentgenio",
+      "atomic_mass": 282,
+      "description": "El roentgenio es un metal de transición sintético y radiactivo. Fue nombrado en honor al físico Wilhelm Conrad Röntgen.",
+      "row": 7,
+      "column": 11
+    },
+    {
+      "number": 112,
+      "symbol": "Cn",
+      "name": "Copernicio",
+      "atomic_mass": 285,
+      "description": "El copernicio es un metal de transición sintético y radiactivo. Fue nombrado en honor al astrónomo Nicolás Copérnico.",
+      "row": 7,
+      "column": 12
+    },
+    {
+      "number": 113,
+      "symbol": "Nh",
+      "name": "Nihonio",
+      "atomic_mass": 286,
+      "description": "El nihonio es un elemento sintético, radiactivo. Fue el primer elemento descubierto por científicos asiáticos y su nombre es un tributo a Japón.",
+      "row": 7,
+      "column": 13
+    },
+    {
+      "number": 114,
+      "symbol": "Fl",
+      "name": "Flerovio",
+      "atomic_mass": 289,
+      "description": "El flerovio es un elemento sintético y radiactivo. Fue nombrado en honor al físico nuclear ruso Gueorgui Fliórov.",
+      "row": 7,
+      "column": 14
+    },
+    {
+      "number": 115,
+      "symbol": "Mc",
+      "name": "Moscovio",
+      "atomic_mass": 290,
+      "description": "El moscovio es un elemento sintético y radiactivo. Su nombre rinde homenaje a la región de Moscú, donde fue sintetizado.",
+      "row": 7,
+      "column": 15
+    },
+    {
+      "number": 116,
+      "symbol": "Lv",
+      "name": "Livermorio",
+      "atomic_mass": 293,
+      "description": "El livermorio es un elemento sintético y radiactivo. Fue nombrado en honor al Laboratorio Nacional Lawrence Livermore en California.",
+      "row": 7,
+      "column": 16
+    },
+    {
+      "number": 117,
+      "symbol": "Ts",
+      "name": "Teneso",
+      "atomic_mass": 294,
+      "description": "El teneso es un halógeno sintético y radiactivo. Su nombre es un tributo al estado de Tennessee, un centro de investigación de elementos transuránicos.",
+      "row": 7,
+      "column": 17
+    },
+    {
+      "number": 118,
+      "symbol": "Og",
+      "name": "Oganesón",
+      "atomic_mass": 294,
+      "description": "El oganesón es un gas noble sintético y radiactivo. Es el elemento más pesado conocido hasta la fecha y su nombre es en honor al físico Yuri Oganesián.",
+      "row": 7,
+      "column": 18
+    }
+  ]
+}

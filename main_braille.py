@@ -208,7 +208,8 @@ class BrailleTablaPeriodicaApp:
         return f"{element['name']}. Símbolo: {element['symbol']}. " \
                f"Número atómico: {element['number']}. " \
                f"Masa atómica: {element['atomic_mass']}. " \
-               f"{element['description']}"
+               f"{element['description']}. " \
+               f"Configuración electrónica: {element['electronic config']}. "
     
     def run(self):
         """Ejecuta la aplicación principal."""

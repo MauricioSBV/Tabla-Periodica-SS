@@ -230,7 +230,7 @@ class BrailleTablaPeriodicaApp:
                     break
                 
                 # Voltear horizontalmente para efecto espejo
-                frame = cv2.flip(frame, 1)
+                #frame = cv2.flip(frame, 1)
                 
                 processed_frame = self.process_frame(frame)
                 
